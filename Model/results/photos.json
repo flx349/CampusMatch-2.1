@@ -1,0 +1,146 @@
+{
+  "metrics": {
+    "image": {
+      "top1": 16,
+      "top3": 16
+    },
+    "text": {
+      "top1": 16,
+      "top3": 16
+    },
+    "both": {
+      "top1": 16,
+      "top3": 16
+    }
+  },
+  "queries": [
+    {
+      "id": 0,
+      "description": "黑色折伞带黄色星星挂件",
+      "auto": "黑色折叠雨伞",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 1,
+      "description": "黑色折叠伞有粉色手绳",
+      "auto": "黑色折叠雨伞",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 2,
+      "description": "黑色弯柄长伞",
+      "auto": "棕色折叠雨伞",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 3,
+      "description": "蓝色折叠伞",
+      "auto": "蓝色折叠雨伞",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 4,
+      "description": "白色无线耳机和充电盒",
+      "auto": "无线蓝牙耳机充电盒",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 5,
+      "description": "头戴式黑色耳机",
+      "auto": "头戴式耳机",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 6,
+      "description": "绿色保温杯上贴笑脸",
+      "auto": "绿色保温杯",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 7,
+      "description": "粉色金属水壶",
+      "auto": "粉色保温杯",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 8,
+      "description": "挂小熊的钥匙串",
+      "auto": "棕色钥匙扣",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 9,
+      "description": "蓝色工作证卡套",
+      "auto": "蓝色学生证卡套",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 10,
+      "description": "深蓝色双肩包",
+      "auto": "蓝色双肩背包",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 11,
+      "description": "向日葵帆布手提袋",
+      "auto": "黄色帆布手提袋",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 12,
+      "description": "绿色线圈本",
+      "auto": "绿色笔记本",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 13,
+      "description": "白色充电宝",
+      "auto": "灰色充电宝",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 14,
+      "description": "黑框眼镜",
+      "auto": "黑框眼镜",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    },
+    {
+      "id": 15,
+      "description": "米色棒球帽",
+      "auto": "棕色棒球帽",
+      "image": 1,
+      "text": 1,
+      "both": 1
+    }
+  ]
+}
